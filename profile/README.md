@@ -1,32 +1,27 @@
 # Illicus
 
-**Engineering leadership and security outcomes without the overhead.**
+**SOC 2 engineering for B2B SaaS on AWS.**
 
-Boutique technical consultancy delivering fractional CTO/CISO services, infrastructure audits, and productized DevOps solutions — led by senior operators with 10+ years of hands-on experience.
+Compliance platforms list the controls you're missing. We build them in your AWS accounts, Terraform and CI/CD, so your audit goes through and your engineers keep shipping.
 
-## What We Do
+## Who it's for
 
-- **Fractional CTO & CISO** — Technical and security leadership for growing teams, without full-time overhead
-- **Infrastructure Audits** — Cloud architecture review, security posture assessment, and cost optimization
-- **Compliance Readiness** — SOC 2, ISO 27001, and HIPAA — from gap analysis to audit-ready in weeks
-- **Migration & Modernization** — Zero-downtime cloud migrations and infrastructure upgrades
-- **CI/CD Setup & Hardening** — Secure delivery pipelines with integrated security scanning
+B2B SaaS teams of 15 to 150 on AWS. A customer is asking for SOC 2 or a security review, and nobody on the team owns security full time.
 
-## Who We Work With
+## What we do
 
-Series A through growth-stage B2B SaaS, FinTech, HealthTech, and DevTools companies that need senior technical leadership, security outcomes, or infrastructure modernization — without hiring full-time executives.
+1. **Two-week assessment, $7,500 fixed.** Read-only access to your AWS accounts, repos and pipelines. Every finding is mapped to the SOC 2 criteria your auditor will test, with a ranked fix list and effort estimates. See a [sample report](https://illicus.com/sample-report/) for a fictional company.
+2. **Remediation sprint, fixed price.** Quoted from the assessment and delivered as pull requests in your repos, with your team reviewing every change. Most sprints run 3 to 6 weeks.
+3. **Keep it passing.** Optional monthly support for evidence, access reviews and new findings, from $3,000 a month.
 
-## By the Numbers
+## Works with what you have
 
-| 10+ years | 50+ engagements | $2B+ client valuations | 100% senior practitioners |
-|:---------:|:---------------:|:----------------------:|:------------------------:|
+Vanta, Drata or Secureframe; your audit firm; Terraform, GitHub Actions, GitLab CI. We don't perform audits; an independent CPA firm does.
 
-## How We Work
+## How we handle access
 
-Fixed-scope, fixed-timeline, fixed-price engagements focused on measurable outcomes. No surprise invoices, no scope creep, no junior consultants learning on your dime. Every engagement includes documentation and knowledge transfer so your team can maintain and evolve the solution.
+Read-only roles first, through your SSO, time-limited and logged. NDA on request.
 
 ---
 
-Established 2013 · Senior-only delivery · Boutique by design
-
-[illicus.com](https://illicus.com) · [LinkedIn](https://linkedin.com/company/illicus)
+[illicus.com](https://illicus.com) · [hello@illicus.com](mailto:hello@illicus.com)
